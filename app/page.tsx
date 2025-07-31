@@ -171,16 +171,12 @@ export default function CapePropertyProsWebsite() {
             </div>
 
             <div className="flex items-center">
-              <div className="text-center">
-                <div className="text-white font-bold text-2xl tracking-wider">
-                  <div className="border-2 border-white px-4 py-2">
-                    ARTISTIC
-                  </div>
-                  <div className="mt-1">
-                    ELEMENTS
-                  </div>
-                </div>
-              </div>
+              <Image
+                src="/white-logo.jpg"
+                alt="Cape Property Pros Logo"
+                width={300}
+                height={120}
+              />
             </div>
 
             <div className="flex items-center space-x-8">
