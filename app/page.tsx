@@ -21,10 +21,6 @@ const PinterestIcon = () => (
 
 const projects = [
   {
-    title: "MURANO AT PORTOFINO",
-    image: "/bathroom.jpg?height=400&width=600&text=Murano+at+Portofino",
-  },
-  {
     title: "INTRACOASTAL REMODEL",
     image: "/Kitchen1.jpg?height=400&width=600&text=Intracoastal+Remodel",
   },
@@ -33,16 +29,20 @@ const projects = [
     image: "/bedroom.jpg?height=400&width=600&text=Boca+Beach+Residence",
   },
   {
+    title: "ARMANI CASA",
+    image: "/bathroom.jpg?height=400&width=600&text=Armani+Casa",
+  },
+  {
+    title: "MURANO AT PORTOFINO",
+    image: "/Slide1.jpg?height=400&width=600&text=Murano+at+Portofino",
+  },
+  {
     title: "CHATAM RESIDENCE",
-    image: "/Slide1.jpg?height=400&width=600&text=Chatam+Residence",
+    image: "/slide2.jpg?height=400&width=600&text=Chatam+Residence",
   },
   {
     title: "SOPHISTICATED CAPE LUXURY",
-    image: "/slide2.jpg?height=400&width=600&text=Sophisticated+Cape+Luxury",
-  },
-  {
-    title: "STUNNING CAPE HOUSE",
-    image: "/slide3.jpg?height=400&width=600&text=Stunning+Cape+House",
+    image: "/slide3.jpg?height=400&width=600&text=Sophisticated+Cape+Luxury",
   },
 ]
 
@@ -171,12 +171,16 @@ export default function CapePropertyProsWebsite() {
             </div>
 
             <div className="flex items-center">
-              <Image
-                src="/white-logo.jpg"
-                alt="Cape Property Pros Logo"
-                width={300}
-                height={120}
-              />
+              <div className="text-center">
+                <div className="text-white font-bold text-2xl tracking-wider">
+                  <div className="border-2 border-white px-4 py-2">
+                    ARTISTIC
+                  </div>
+                  <div className="mt-1">
+                    ELEMENTS
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div className="flex items-center space-x-8">
