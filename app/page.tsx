@@ -193,7 +193,7 @@ export default function CapePropertyProsWebsite() {
             </div>
 
             {/* Center Logo */}
-            <div className="flex items-center">
+            <div className="flex items-center -ml-8">
               <Image
                 src="/white-logo.png"
                 alt="Cape Property Pros Logo"
