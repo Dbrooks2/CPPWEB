@@ -21,39 +21,56 @@ const PinterestIcon = () => (
 
 const projects = [
   {
-    title: "INTRACOASTAL REMODEL",
-    image: "/Kitchen1.jpg?height=400&width=600&text=Intracoastal+Remodel",
+    title: "CHATHAM RESIDENCE",
+    image: "/bathroom.jpg?height=400&width=600&text=Chatham+Residence",
   },
   {
-    title: "BOCA BEACH RESIDENCE",
-    image: "/bedroom.jpg?height=400&width=600&text=Boca+Beach+Residence",
+    title: "HYANNIS BEACH HOUSE",
+    image: "/Kitchen1.jpg?height=400&width=600&text=Hyannis+Beach+House",
   },
   {
-    title: "ARMANI CASA",
-    image: "/bathroom.jpg?height=400&width=600&text=Armani+Casa",
+    title: "PROVINCETOWN LOFT",
+    image: "/bedroom.jpg?height=400&width=600&text=Provincetown+Loft",
   },
   {
-    title: "MURANO AT PORTOFINO",
-    image: "/Slide1.jpg?height=400&width=600&text=Murano+at+Portofino",
+    title: "FALMOUTH RETREAT",
+    image: "/Slide1.jpg?height=400&width=600&text=Falmouth+Retreat",
   },
   {
-    title: "CHATAM RESIDENCE",
-    image: "/slide2.jpg?height=400&width=600&text=Chatam+Residence",
+    title: "WELLFLEET MODERN",
+    image: "/slide2.jpg?height=400&width=600&text=Wellfleet+Modern",
   },
   {
-    title: "SOPHISTICATED CAPE LUXURY",
-    image: "/slide3.jpg?height=400&width=600&text=Sophisticated+Cape+Luxury",
+    title: "DENNIS COTTAGE",
+    image: "/slide3.jpg?height=400&width=600&text=Dennis+Cottage",
   },
 ]
 
 const testimonials = [
   {
-    text: "I always came in for custom framing. And they have the best accessories selection. But now I was able to order wallpaper and rugs for my condo. New owners are great!",
-    author: "- Loretta",
+    text: "Cape Property Pros transformed our outdated kitchen into a modern masterpiece. The attention to detail and quality craftsmanship exceeded our expectations. We couldn't be happier with the results!",
+    author: "- Sarah & Mike, Hyannis",
+    image: "/Kitchen1.jpg",
   },
   {
-    text: "NEW OWNERS ARE GREAT",
-    author: "- Customer Review",
+    text: "From the initial consultation to the final reveal, the team at CPP was professional, creative, and truly passionate about their work. Our bathroom renovation is absolutely stunning!",
+    author: "- Jennifer & Tom, Dennis",
+    image: "/bathroom.jpg",
+  },
+  {
+    text: "The showroom experience was incredible - being able to see and touch all the materials made our decision process so much easier. The final result is exactly what we envisioned!",
+    author: "- Lisa & David, Falmouth",
+    image: "/bedroom.jpg",
+  },
+  {
+    text: "Outstanding service and beautiful work! They helped us create the perfect coastal aesthetic for our Cape Cod home. Highly recommend their expertise and attention to detail.",
+    author: "- Amanda & Robert, Chatham",
+    image: "/Slide1.jpg",
+  },
+  {
+    text: "CPP Kitchen and Bath delivered beyond our expectations. The team's knowledge of Cape Cod style combined with modern functionality created the perfect space for our family.",
+    author: "- Maria & James, Wellfleet",
+    image: "/slide2.jpg",
   },
 ]
 
@@ -109,7 +126,7 @@ export default function CapePropertyProsWebsite() {
       {/* Left Social Media Sidebar */}
       <div className="fixed left-4 top-1/2 transform -translate-y-1/2 z-40 flex flex-col space-y-4">
         <Link 
-          href="mailto:info@capepropertypros.com" 
+          href="mailto:info@cppkitchenbath.com" 
           className="backdrop-blur-sm p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
           style={{
             background: 'linear-gradient(to right, rgba(220, 203, 188, 0.8), rgba(196, 174, 158, 0.75), rgba(155, 133, 117, 0.7))'
@@ -117,8 +134,10 @@ export default function CapePropertyProsWebsite() {
         >
           <Mail className="w-5 h-5 text-white hover:text-gray-100" />
         </Link>
-        <Link 
-          href="#" 
+                <Link 
+          href="https://www.facebook.com/cppkitchenbath/" 
+          target="_blank"
+          rel="noopener noreferrer"
           className="backdrop-blur-sm p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
           style={{
             background: 'linear-gradient(to right, rgba(220, 203, 188, 0.8), rgba(196, 174, 158, 0.75), rgba(155, 133, 117, 0.7))'
@@ -127,7 +146,9 @@ export default function CapePropertyProsWebsite() {
           <Facebook className="w-5 h-5 text-white hover:text-blue-200" />
         </Link>
         <Link 
-          href="#" 
+          href="https://www.instagram.com/cppkitchenbath/?hl=en" 
+          target="_blank"
+          rel="noopener noreferrer"
           className="backdrop-blur-sm p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
           style={{
             background: 'linear-gradient(to right, rgba(220, 203, 188, 0.8), rgba(196, 174, 158, 0.75), rgba(155, 133, 117, 0.7))'
@@ -158,35 +179,35 @@ export default function CapePropertyProsWebsite() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-28">
+            {/* Left Navigation Items */}
             <div className="flex items-center space-x-8">
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
+              <Link href="/projects" className="text-white hover:text-gray-300 font-medium">
                 PROJECTS
               </Link>
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
-                DESIGN
+              <Link href="/about" className="text-white hover:text-gray-300 font-medium">
+                ABOUT US
               </Link>
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
-                SHOP NOW
+              <Link href="/blog" className="text-white hover:text-gray-300 font-medium">
+                BLOG
               </Link>
             </div>
 
+            {/* Center Logo */}
             <div className="flex items-center">
               <Image
-                src="/white-logo.jpg"
+                src="/white-logo.png"
                 alt="Cape Property Pros Logo"
                 width={300}
                 height={120}
               />
             </div>
 
+            {/* Right Navigation Items */}
             <div className="flex items-center space-x-8">
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
+              <Link href="/showroom" className="text-white hover:text-gray-300 font-medium">
                 SHOWROOM
               </Link>
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
-                OUR TEAM
-              </Link>
-              <Link href="#" className="text-white hover:text-gray-300 font-medium">
+              <Link href="/contact" className="text-white hover:text-gray-300 font-medium cursor-pointer">
                 CONTACT US
               </Link>
             </div>
@@ -197,37 +218,42 @@ export default function CapePropertyProsWebsite() {
       {/* Hero Section */}
       <section className="relative h-screen">
         <div className="absolute inset-0">
-          <Image
-            src="/hero-kitchen.jpg"
-            alt="Luxury Kitchen Design Showroom"
-            fill
-            className="object-cover"
-            priority
-          />
+                         <Image
+                 src="/hero-kitchen.jpg"
+                 alt="Luxury Kitchen Design Showroom"
+                 fill
+                 className="object-cover"
+                 priority
+                 quality={95}
+               />
           <div className="absolute inset-0 bg-gradient-to-b from-background/20 to-background/60" />
         </div>
         <div className="relative z-10 flex items-end justify-center h-full pb-32">
           <div className="text-center text-primary">
             <h1 className="text-6xl md:text-7xl font-light mb-8 tracking-wide gradient-text-white">INTERIOR DESIGN & HOME DECOR</h1>
             <div className="flex gap-4 justify-center">
-              <Button
-                variant="outline"
-                className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
-                style={{
-                  background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
-                }}
-              >
-                INTERIOR DESIGN
-              </Button>
-              <Button
-                variant="outline"
-                className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
-                style={{
-                  background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
-                }}
-              >
-                SHOP NOW
-              </Button>
+              <Link href="/showroom">
+                <Button
+                  variant="outline"
+                  className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
+                  style={{
+                    background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
+                  }}
+                >
+                  INTERIOR DESIGN
+                </Button>
+              </Link>
+              <Link href="/contact">
+                <Button
+                  variant="outline"
+                  className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
+                  style={{
+                    background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
+                  }}
+                >
+                  SHOP NOW
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -253,13 +279,14 @@ export default function CapePropertyProsWebsite() {
 
           <div className="relative">
             <div className="aspect-video rounded-lg overflow-hidden">
-              <Image
-                src="/House.jpg?height=600&width=1200&text=Boca+Beach+Residence+Video"
-                alt="HYANNIS RESIDENCE"
-                width={1200}
-                height={600}
-                className="w-full h-full object-cover"
-              />
+                             <Image
+                 src="/House.jpg?height=600&width=1200&text=Boca+Beach+Residence+Video"
+                 alt="HYANNIS RESIDENCE"
+                 width={1200}
+                 height={600}
+                 className="w-full h-full object-cover"
+                 quality={95}
+               />
             </div>
           </div>
         </div>
@@ -280,81 +307,100 @@ export default function CapePropertyProsWebsite() {
                 It is reflected in our bespoke designs, project management, through to completion. We are your creative
                 partner, providing a turnkey solution to make your dreams a reality.
               </p>
-              <Button
-                variant="outline"
-                className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
-              >
-                GET CONSULTATION
-              </Button>
+              <Link href="/contact">
+                <Button
+                  variant="outline"
+                  className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
+                >
+                  GET CONSULTATION
+                </Button>
+              </Link>
             </div>
             <div className="relative">
               <div className="border border-border p-4">
-                <Image
-                  src="/photo (30).jpg?height=500&width=700&text=Luxury+Kitchen+Interior"
-                  alt="Luxury Kitchen Interior"
-                  width={700}
-                  height={500}
-                  className="w-full h-auto"
-                />
+                                 <Image
+                   src="/photo (30).jpg?height=500&width=700&text=Luxury+Kitchen+Interior"
+                   alt="Luxury Kitchen Interior"
+                   width={700}
+                   height={500}
+                   className="w-full h-auto"
+                   quality={95}
+                 />
               </div>
             </div>
           </div>
         </div>
-      </section>
+             </section>
 
-      {/* Completed Projects Carousel */}
-      <section className="py-16 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-script text-black mb-6 font-medium">
-              Completed Projects
-            </h2>
-          </div>
-
+               {/* Quote Section */}
+        <section className="py-16 bg-background">
           <div className="relative">
-            <div className="overflow-hidden">
-              <div
-                className="flex transition-transform duration-500"
-                style={{ transform: `translateX(-${currentProject * (100 / 3)}%)`, width: `${(projects.length / 3) * 100}%` }}
-              >
-                {projects.map((project, index) => (
-                  <div
-                    key={index}
-                    className="flex-shrink-0 w-full md:w-1/3 px-4 box-border"
-                    style={{ maxWidth: '100%', minWidth: 0 }}
-                  >
-                    <div className="aspect-[4/3] overflow-hidden rounded-lg shadow-lg">
-                      <Image
-                        src={project.image || "/bathroom.jpg.svg"}
-                        alt={project.title}
-                        width={400}
-                        height={300}
-                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                      />
-                    </div>
-                    <h3 className="text-center mt-6 text-foreground font-light tracking-wider text-lg uppercase">{project.title}</h3>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <button
-              onClick={prevProject}
-              className="absolute left-2 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg disabled:opacity-50 transition-all duration-300"
-              disabled={currentProject === 0}
-            >
-              <ChevronLeft className="w-6 h-6 text-gray-700" />
-            </button>
-            <button
-              onClick={nextProject}
-              className="absolute right-2 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg disabled:opacity-50 transition-all duration-300"
-              disabled={currentProject >= projects.length - 3}
-            >
-              <ChevronRight className="w-6 h-6 text-gray-700" />
-            </button>
+            <div 
+              className="absolute inset-0 opacity-25"
+              style={{
+                background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 0.95), rgba(155, 133, 117, 0.9))'
+              }}
+            />
+                         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-12">
+               <blockquote className="text-3xl font-light text-black italic leading-relaxed">
+                 <span className="text-6xl opacity-80" style={{ color: 'rgba(220, 203, 188, 1)' }}>"</span>Our Interior Design Studio is your creative partner, thoughtfully crafting your dreams into reality."
+               </blockquote>
+             </div>
           </div>
-        </div>
-      </section>
+        </section>
+ 
+                     {/* Completed Projects Grid */}
+       <section className="py-20 bg-background">
+         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+           <div className="text-center mb-16">
+             <h2 className="text-5xl font-script text-black mb-4 font-medium">
+               Completed Projects
+             </h2>
+             <p className="text-muted-foreground text-lg">Discover our latest interior design transformations</p>
+           </div>
+
+           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+             {projects.map((project, index) => (
+               <div
+                 key={index}
+                 className="group cursor-pointer"
+               >
+                 <div className="relative overflow-hidden rounded-xl shadow-lg mb-4">
+                                       <Image
+                      src={project.image || "/bathroom.jpg.svg"}
+                      alt={project.title}
+                      width={800}
+                      height={600}
+                      className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"
+                      quality={95}
+                    />
+                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                   <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                     <h3 className="text-white font-light tracking-wider text-lg uppercase mb-2">
+                       {project.title}
+                     </h3>
+                     <p className="text-white/90 text-sm">View Project Details</p>
+                   </div>
+                 </div>
+                 <h3 className="text-center text-foreground font-light tracking-wider text-lg uppercase group-hover:text-primary transition-colors duration-300">
+                   {project.title}
+                 </h3>
+               </div>
+             ))}
+           </div>
+
+           <div className="text-center mt-12">
+             <Link href="/projects">
+               <Button
+                 variant="outline"
+                 className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
+               >
+                 VIEW ALL PROJECTS
+               </Button>
+             </Link>
+           </div>
+         </div>
+       </section>
 
       {/* Who We Are */}
       <section 
@@ -366,13 +412,14 @@ export default function CapePropertyProsWebsite() {
         <div className="max-w-full">
           <div className="grid lg:grid-cols-2 min-h-[600px]">
             <div className="relative">
-              <Image
-                src="/ToniCPP-9.jpg?height=400&width=600&text=Testimonial+Interior"
-                alt="Drew and Katya Thompson"
-                width={800}
-                height={600}
-                className="w-full h-full object-cover"
-              />
+                             <Image
+                 src="/ToniCPP-9.jpg?height=400&width=600&text=Testimonial+Interior"
+                 alt="Drew and Katya Thompson"
+                 width={800}
+                 height={600}
+                 className="w-full h-full object-cover"
+                 quality={95}
+               />
               <div className="absolute bottom-8 left-8 bg-white rounded-full p-4 shadow-lg">
                 <div className="text-center">
                   
@@ -395,12 +442,14 @@ export default function CapePropertyProsWebsite() {
                   Our Boutique showcases High-End Furniture • Unique Home Accessories • Exquisite Art and Framing •
                   Gorgeous Rugs • Vibrant Lighting • Luscious Bedding and Much More
                 </p>
-                <Button
-                  variant="outline"
-                  className="border-white text-white hover:bg-white hover:text-black px-8 py-3 bg-transparent text-sm tracking-wider"
-                >
-                  LEARN MORE
-                </Button>
+                <Link href="/about">
+                  <Button
+                    variant="outline"
+                    className="border-white text-white hover:bg-white hover:text-black px-8 py-3 bg-transparent text-sm tracking-wider"
+                  >
+                    LEARN MORE
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
@@ -413,13 +462,14 @@ export default function CapePropertyProsWebsite() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="border border-border p-4">
-                <Image
-                  src="/cs3 (1).jpg?height=400&width=600&text=Showroom+Interior"
-                  alt="Showroom Interior"
-                  width={600}
-                  height={400}
-                  className="w-full h-auto"
-                />
+                                 <Image
+                   src="/cs3 (1).jpg?height=400&width=600&text=Showroom+Interior"
+                   alt="Showroom Interior"
+                   width={600}
+                   height={400}
+                   className="w-full h-auto"
+                   quality={95}
+                 />
               </div>
             </div>
             <div>
@@ -436,21 +486,25 @@ export default function CapePropertyProsWebsite() {
                 licensed Interior Designers as well as white-glove delivery, setup, and installation.
               </p>
               <div className="flex gap-4">
-                <Button 
-                  variant="default" 
-                  className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
-                  style={{
-                    background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
-                  }}
-                >
-                  GO TO THE SHOWROOM
-                </Button>
-                <Button
-                  variant="outline"
-                  className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
-                >
-                  SHOP ONLINE
-                </Button>
+                <Link href="/showroom">
+                  <Button 
+                    variant="default" 
+                    className="px-8 py-3 text-white border-0 hover:opacity-90 transition-opacity"
+                    style={{
+                      background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))'
+                    }}
+                  >
+                    GO TO THE SHOWROOM
+                  </Button>
+                </Link>
+                <Link href="/contact">
+                  <Button
+                    variant="outline"
+                    className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
+                  >
+                    SHOP ONLINE
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
@@ -489,55 +543,33 @@ export default function CapePropertyProsWebsite() {
                   Check out our latest blogs and social media to see what inspires us, current projects, and our take on
                   design elements.
                 </p>
-                <Button
-                  variant="outline"
-                  className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
-                >
-                  READ BLOG
-                </Button>
+                <Link href="/blog">
+                  <Button
+                    variant="outline"
+                    className="border-border text-foreground hover:bg-secondary px-8 py-3 bg-transparent"
+                  >
+                    READ BLOG
+                  </Button>
+                </Link>
               </div>
               <div className="relative">
-                <Image
-                  src="/Tonjy.jpg?height=500&width=600&text=Woman+on+Luxury+Sofa"
-                  alt="Woman on Luxury Sofa"
-                  width={600}
-                  height={500}
-                  className="w-full h-full object-cover"
-                />
+                                 <Image
+                   src="/Tonjy.jpg?height=500&width=600&text=Woman+on+Luxury+Sofa"
+                   alt="Woman on Luxury Sofa"
+                   width={600}
+                   height={500}
+                   className="w-full h-full object-cover"
+                   quality={95}
+                 />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Featured In */}
-      <section className="py-16 bg-background">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl gradient-text text-center mb-12 tracking-wider">FEATURED IN</h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-            {featuredLogos.map((logo, index) => (
-              <div key={index} className="flex justify-center">
-                <Image
-                  src={logo.logo || "/placeholder.svg"}
-                  alt={logo.name}
-                  width={120}
-                  height={60}
-                  className="opacity-60 hover:opacity-100 transition-opacity"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* Quote Section */}
-      <section className="py-16 bg-background">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <blockquote className="text-3xl font-light text-muted-foreground italic leading-relaxed">
-            "Our Interior Design Studio is your creative partner, thoughtfully crafting your dreams into reality."
-          </blockquote>
-        </div>
-      </section>
+
+
 
       {/* Testimonials */}
       <section className="py-20 bg-background">
@@ -545,16 +577,22 @@ export default function CapePropertyProsWebsite() {
           <h2 className="text-4xl gradient-text text-center mb-16 tracking-wider">TESTIMONIALS</h2>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
-              <Image
-                src="/testimony.jpg?height=400&width=600&text=Testimonial+Interior"
-                alt="Testimonial Interior"
-                width={600}
-                height={400}
-                className="w-full h-auto rounded-lg"
-              />
+                             <Image
+                 src={testimonials[currentTestimonial].image}
+                 alt="Testimonial Interior"
+                 width={600}
+                 height={400}
+                 className="w-full h-auto rounded-lg"
+                 quality={95}
+               />
             </div>
             <div>
-              <div className="text-6xl text-muted mb-4">"</div>
+              <div className="text-6xl mb-4" style={{
+                background: 'linear-gradient(to right, rgba(220, 203, 188, 1), rgba(196, 174, 158, 1), rgba(155, 133, 117, 1))',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text'
+              }}>"</div>
               <h3 className="text-2xl font-light text-foreground mb-6">
                 {testimonials[currentTestimonial].text.split(" ").slice(0, 4).join(" ")}
               </h3>
@@ -584,16 +622,16 @@ export default function CapePropertyProsWebsite() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-4 gap-8">
             {/* Logo and Info */}
-            <div>
-              <Image
-                src="/white-logo.jpg"
-                alt="Cape Property Pros Logo"
-                width={240}
-                height={110}
-                className="mb-6"
-              />
-              <p className="text-sm text-muted-foreground mb-4">luxury decor • framing • designs</p>
-            </div>
+                         <div>
+               <Image
+                 src="/white-logo.png"
+                 alt="Cape Property Pros Logo"
+                 width={240}
+                 height={110}
+                 className="mb-6"
+               />
+               <p className="text-sm text-muted-foreground mb-4">luxury decor • framing • designs</p>
+             </div>
 
             {/* Contact Info */}
             <div>
@@ -612,7 +650,7 @@ export default function CapePropertyProsWebsite() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4" />
-                  <span>info@capepropertypros.com</span>
+                  <span>info@cppkitchenbath.com</span>
                 </div>
               </div>
             </div>
@@ -649,10 +687,10 @@ export default function CapePropertyProsWebsite() {
 
           {/* Social Media */}
           <div className="flex justify-center space-x-4 mt-12 pt-8 border-t border-border">
-            <Link href="#" className="text-muted-foreground hover:text-primary-foreground">
+            <Link href="https://www.instagram.com/cppkitchenbath/?hl=en" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary-foreground">
               <Instagram className="w-6 h-6" />
             </Link>
-            <Link href="#" className="text-muted-foreground hover:text-primary-foreground">
+            <Link href="https://www.facebook.com/cppkitchenbath/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary-foreground">
               <Facebook className="w-6 h-6" />
             </Link>
             <Link href="#" className="text-muted-foreground hover:text-primary-foreground">
